@@ -1,8 +1,10 @@
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Found: 62/66
+Found: 60/66
 
 Missing from upstream playlist:
 ACC Network
 NBC Sports Network
+TNT Sports 4
 Lifetime Movies
 Starz Cinema
+Disney XD
