@@ -1,7 +1,7 @@
 DYLIO-LIVE stream selection report (NOT a live playback check)
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
 Channels found: 59/66
-Cellular URL differs from standard: 0
+Cellular URL differs from standard: 1
 
 Missing channel IDs from source:
 ACC Network
@@ -13,7 +13,7 @@ Starz Cinema
 Disney XD
 
 Cellular URL differs (chosen by format/security/quality hints):
-None
+Cartoon Network (United States)
 
 Notes: A channel listed here can still be offline, geo-restricted,
 subscription-protected, fixed-bitrate or inaccessible on your network.
