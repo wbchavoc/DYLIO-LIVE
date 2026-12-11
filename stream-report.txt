@@ -6,11 +6,11 @@ Cellular URL differs from standard: 1
 Missing channel IDs from source:
 ACC Network
 NBC Sports Network
+NFL Network
 TNT Sports 4
 AMC
-Lifetime Movies
+A&E
 Starz Cinema
-Disney XD
 
 Cellular URL differs (chosen by format/security/quality hints):
 Cartoon Network (United States)
