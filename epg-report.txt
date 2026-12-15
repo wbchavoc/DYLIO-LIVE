@@ -1,10 +1,10 @@
-DYLIO-LIVE EPG report (2026-12-14T19:00:01.430217+00:00)
-Playlist IDs: 60
-US: 36 matched channel IDs / 11944 matched programmes
+DYLIO-LIVE EPG report (2026-12-15T22:56:55.771898+00:00)
+Playlist IDs: 59
+US: 35 matched channel IDs / 9348 matched programmes
 Sports: 0 matched channel IDs / 0 matched programmes
-Free TV: 6 matched channel IDs / 868 matched programmes
+Free TV: 6 matched channel IDs / 838 matched programmes
 US Local: 0 matched channel IDs / 0 matched programmes
-UK: 12 matched channel IDs / 2855 matched programmes
+UK: 11 matched channel IDs / 2108 matched programmes
 Successfully read source files: 5/5
-Playlist IDs with programming: 40/60
+Playlist IDs with programming: 39/59
 Without schedule: CBS Sports Golazo! Network, TBS (West), TNT (USA West), TruTV West, USA Today, WPXI NBC, AWE, AFV, Charge!, History Channel (United States), More True Crime, TMZ, Cinemax (United States) (West), Lifetime Movies, Starz West, TCM West, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="5 - Kids",Nickelodeon (United States), Nickelodeon Pluto, PBS Kids Eastern, PBS Kids Pacific
