@@ -1,6 +1,6 @@
 DYLIO-LIVE stream selection report (NOT a live playback check)
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Channels found: 58/66
+Channels found: 57/66
 Cellular URL differs from standard: 1
 
 Missing channel IDs from source:
@@ -12,6 +12,7 @@ AMC
 A&E
 Starz Cinema
 Disney Channel (United States)
+Nickelodeon (United States)
 
 Cellular URL differs (chosen by format/security/quality hints):
 Cartoon Network (United States)

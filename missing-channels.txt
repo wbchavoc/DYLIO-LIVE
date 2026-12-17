@@ -1,5 +1,5 @@
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Found: 58/66
+Found: 57/66
 
 Missing from upstream playlist:
 ACC Network
@@ -10,3 +10,4 @@ AMC
 A&E
 Starz Cinema
 Disney Channel (United States)
+Nickelodeon (United States)
