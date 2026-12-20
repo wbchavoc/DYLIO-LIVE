@@ -1,13 +1,14 @@
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Found: 57/66
+Found: 56/66
 
 Missing from upstream playlist:
-ACC Network
+Fox Sports 2
 NBC Sports Network
 NFL Network
 TNT Sports 4
 AMC
 A&E
+HBO
+HBO Hits
 Starz Cinema
-Disney Channel (United States)
-Nickelodeon (United States)
+Teen Nick

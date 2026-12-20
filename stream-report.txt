@@ -1,18 +1,19 @@
 DYLIO-LIVE stream selection report (NOT a live playback check)
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Channels found: 57/66
+Channels found: 56/66
 Cellular URL differs from standard: 0
 
 Missing channel IDs from source:
-ACC Network
+Fox Sports 2
 NBC Sports Network
 NFL Network
 TNT Sports 4
 AMC
 A&E
+HBO
+HBO Hits
 Starz Cinema
-Disney Channel (United States)
-Nickelodeon (United States)
+Teen Nick
 
 Cellular URL differs (chosen by format/security/quality hints):
 None
