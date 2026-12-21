@@ -1,10 +1,8 @@
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Found: 56/66
+Found: 58/66
 
 Missing from upstream playlist:
-Fox Sports 2
 NBC Sports Network
-NFL Network
 TNT Sports 4
 AMC
 A&E
