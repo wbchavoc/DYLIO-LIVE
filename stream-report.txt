@@ -1,13 +1,12 @@
 DYLIO-LIVE stream selection report (NOT a live playback check)
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Channels found: 58/66
+Channels found: 59/66
 Cellular URL differs from standard: 1
 
 Missing channel IDs from source:
 NBC Sports Network
 TNT Sports 4
 AMC
-A&E
 HBO
 HBO Hits
 Starz Cinema

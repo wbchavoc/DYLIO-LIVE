@@ -1,11 +1,10 @@
 Source: https://raw.githubusercontent.com/wbchavoc/Live-TV/main/channels.m3u
-Found: 58/66
+Found: 59/66
 
 Missing from upstream playlist:
 NBC Sports Network
 TNT Sports 4
 AMC
-A&E
 HBO
 HBO Hits
 Starz Cinema
