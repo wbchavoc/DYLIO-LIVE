@@ -1,10 +1,10 @@
-DYLIO-LIVE EPG report (2026-12-27T19:41:08.581861+00:00)
+DYLIO-LIVE EPG report (2026-12-28T11:16:05.608577+00:00)
 Playlist IDs: 60
-US: 37 matched channel IDs / 9503 matched programmes
+US: 37 matched channel IDs / 12010 matched programmes
 Sports: 0 matched channel IDs / 0 matched programmes
-Free TV: 6 matched channel IDs / 810 matched programmes
-US Local: download/parse failed (HTTPError: HTTP Error 503: Backend.max_conn reached)
-UK: download/parse failed (HTTPError: HTTP Error 503: Backend.max_conn reached)
-Successfully read source files: 3/5
+Free TV: 6 matched channel IDs / 657 matched programmes
+US Local: 0 matched channel IDs / 0 matched programmes
+UK: 12 matched channel IDs / 3546 matched programmes
+Successfully read source files: 5/5
 Playlist IDs with programming: 41/60
 Without schedule: CBS Sports Golazo! Network, TBS (West), TNT (USA West), TruTV West, USA Today, WPXI NBC, AWE, AFV, Charge!, History Channel (United States), More True Crime, TMZ, Cinemax (United States) (West), Lifetime Movies, Starz West, TCM West, Nickelodeon Pluto, PBS Kids Eastern, PBS Kids Pacific
