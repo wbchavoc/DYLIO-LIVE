@@ -1,10 +1,10 @@
-DYLIO-LIVE EPG report (2026-12-31T10:42:56.025356+00:00)
+DYLIO-LIVE EPG report (2026-12-31T21:21:17.259170+00:00)
 Playlist IDs: 59
-US: 36 matched channel IDs / 11463 matched programmes
+US: 36 matched channel IDs / 10696 matched programmes
 Sports: 0 matched channel IDs / 0 matched programmes
-Free TV: 11 matched channel IDs / 1064 matched programmes
+Free TV: 11 matched channel IDs / 1143 matched programmes
 US Local: 0 matched channel IDs / 0 matched programmes
-UK: 12 matched channel IDs / 3880 matched programmes
+UK: 12 matched channel IDs / 3641 matched programmes
 Successfully read source files: 5/5
 Playlist IDs with programming: 44/59
 Without schedule: TBS (West), TNT (USA West), TruTV West, WPXI NBC, AWE, AFV, Charge!, History Channel (United States), Cinemax (United States) (West), Lifetime Movies, Starz West, TCM West, Nickelodeon Pluto, PBS Kids Eastern, PBS Kids Pacific
